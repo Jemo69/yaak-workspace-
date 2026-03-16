@@ -1,0 +1,22 @@
+type: http_request
+model: http_request
+id: rq_G8bdxqUEuB
+createdAt: 2026-03-13T01:25:50.123201500
+updatedAt: 2026-03-16T23:15:34.309403100
+workspaceId: wk_9mZZCUANJA
+folderId: fl_pqST3s4ej4
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: ''
+  value: ''
+  id: evhaBVRWit
+method: GET
+name: ''
+sortPriority: 0.0
+url: https://new-portfolio-ten-amber.vercel.app/api/blog
+urlParameters: []

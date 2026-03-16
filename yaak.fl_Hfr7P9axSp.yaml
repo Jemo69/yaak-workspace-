@@ -1,0 +1,13 @@
+type: folder
+model: folder
+id: fl_Hfr7P9axSp
+createdAt: 2026-03-16T23:14:36.108680600
+updatedAt: 2026-03-16T23:15:28.814559800
+workspaceId: wk_9mZZCUANJA
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: youtube-downloader
+sortPriority: 2000.0

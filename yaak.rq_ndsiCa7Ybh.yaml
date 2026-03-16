@@ -1,0 +1,35 @@
+type: http_request
+model: http_request
+id: rq_ndsiCa7Ybh
+createdAt: 2025-12-18T23:42:59.736311
+updatedAt: 2026-03-16T23:14:55.147014100
+workspaceId: wk_9mZZCUANJA
+folderId: fl_Hfr7P9axSp
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+
+        "user_email":"jemolife69@gmail.com"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: jemo
+  value: 'true '
+  id: iwfSJws5NQ
+- enabled: true
+  name: ''
+  value: ''
+  id: w2iYCButQJ
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hqTyjY6xGb
+method: POST
+name: youtube-forget-password-user
+sortPriority: 407.4074074074074
+url: http://127.0.0.1:8000/user/forgot-password/
+urlParameters: []

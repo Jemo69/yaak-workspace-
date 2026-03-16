@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_wMFNB9UGtt
+createdAt: 2025-12-18T22:23:31.163762300
+updatedAt: 2026-03-16T23:14:49.179738400
+workspaceId: wk_9mZZCUANJA
+folderId: fl_Hfr7P9axSp
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "name":"jemo",
+      "user_email":"jemolife69@gmail.com",
+      "password":"w\\i;q,,RJ:m^&"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: CcBkYQPJJ6
+method: POST
+name: youtube-login-user
+sortPriority: 0.0
+url: http://127.0.0.1:8000/user/login/
+urlParameters: []

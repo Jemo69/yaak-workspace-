@@ -1,0 +1,31 @@
+type: http_request
+model: http_request
+id: rq_UX7v95vCLj
+createdAt: 2025-11-30T20:03:40.297726600
+updatedAt: 2026-03-16T23:14:52.056481800
+workspaceId: wk_9mZZCUANJA
+folderId: fl_Hfr7P9axSp
+authentication: {}
+authenticationType: null
+body:
+  text: "{\n \"user\":1, \n \"url\":\"https://www.youtube.com/live/IuASztdLEW8?si=-kKveHx5wnh655KY\"\n}"
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: jemo
+  value: 'true '
+  id: iwfSJws5NQ
+- enabled: true
+  name: ''
+  value: ''
+  id: w2iYCButQJ
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hqTyjY6xGb
+method: POST
+name: youtube-download-video
+sortPriority: 333.3333333333333
+url: http://127.0.0.1:8000/video/posts/
+urlParameters: []

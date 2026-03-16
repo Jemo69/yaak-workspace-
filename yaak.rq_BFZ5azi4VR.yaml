@@ -1,0 +1,31 @@
+type: http_request
+model: http_request
+id: rq_BFZ5azi4VR
+createdAt: 2025-12-18T22:23:58.573399300
+updatedAt: 2026-03-16T23:14:57.930132
+workspaceId: wk_9mZZCUANJA
+folderId: fl_Hfr7P9axSp
+authentication: {}
+authenticationType: null
+body:
+  text: "{\n  \"name\":\"jemo\",\n  \"user_email\":\"jemolife59@gmail.com\",\n  \"password\":\"jemolife69.\"\n  \n}"
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: jemo
+  value: 'true '
+  id: iwfSJws5NQ
+- enabled: true
+  name: ''
+  value: ''
+  id: w2iYCButQJ
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hqTyjY6xGb
+method: POST
+name: youtube-create-user
+sortPriority: 1333.3333333333333
+url: http://127.0.0.1:8000/user/registers/
+urlParameters: []

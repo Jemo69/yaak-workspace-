@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_SpA3LkVezv
+createdAt: 2026-02-03T02:12:00.633219200
+updatedAt: 2026-03-16T23:13:04.085408300
+workspaceId: wk_9mZZCUANJA
+folderId: fl_JEaxTti7Ch
+authentication:
+  username: ''
+authenticationType: basic
+body:
+  text: |-
+    {
+        "email": "jemolife69@gmail.com",
+        "password": "x*G@6!@&277F8*^LY^^xU9"
+      }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: 8TNr2itdTV
+method: POST
+name: ''
+sortPriority: 2333.3333333333335
+url: https://beta.appflowy.cloud/gotrue/token?grant_type=password
+urlParameters: []

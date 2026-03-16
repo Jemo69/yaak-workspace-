@@ -1,0 +1,44 @@
+type: http_request
+model: http_request
+id: rq_RxmiA7x7ZA
+createdAt: 2025-12-19T03:00:13.918529200
+updatedAt: 2026-03-16T23:14:49.203045200
+workspaceId: wk_9mZZCUANJA
+folderId: fl_Hfr7P9axSp
+authentication:
+  disabled: false
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6ImplbW9saWZlNTlAZ21haWwuY29tIiwiZXhwIjoxNzY2MTA5OTYyfQ.bXylrI0EjUTv8X3SHMGAcvajJoWcCwsPHR2IxYUiW5g
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "url":"https://youtube.com/playlist?list=PL0vfts4VzfNjS8-DG68UDBZyeVkND3AXt&si=u2S3YtkR4zX1_kdg"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: IB97kjpVcF
+- enabled: true
+  name: Authorization
+  value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJlbWFpbCI6ImplbW9saWZlNTlAZ21haWwuY29tIiwiZXhwIjoxNzY2MTA5OTYyfQ.bXylrI0EjUTv8X3SHMGAcvajJoWcCwsPHR2IxYUiW5g
+  id: YCgVIeewgx
+- enabled: true
+  name: ''
+  value: ''
+  id: PrT2zGGqNF
+method: POST
+name: youtube-download-playlist
+sortPriority: 1000.0
+url: http://127.0.0.1:8000/playlist/posts/
+urlParameters:
+- enabled: true
+  name: ''
+  value: ''
+  id: 0YECkt5hIN
+- enabled: true
+  name: ''
+  value: ''
+  id: 9R9QVqhBim

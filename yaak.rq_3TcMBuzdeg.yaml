@@ -1,0 +1,31 @@
+type: http_request
+model: http_request
+id: rq_3TcMBuzdeg
+createdAt: 2025-12-18T22:34:28.059514400
+updatedAt: 2026-03-16T23:14:53.699237600
+workspaceId: wk_9mZZCUANJA
+folderId: fl_Hfr7P9axSp
+authentication: {}
+authenticationType: null
+body:
+  text: "{\n  \"name\":\"jemo\",\n  \"user_email\":\"jemolife69@gmail.com\",\n  \"password\":\"jemolife69.\"\n  \n}\n"
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: jemo
+  value: 'true '
+  id: iwfSJws5NQ
+- enabled: true
+  name: ''
+  value: ''
+  id: w2iYCButQJ
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hqTyjY6xGb
+method: POST
+name: youtube-get-all-users
+sortPriority: 555.5555555555555
+url: http://127.0.0.1:8000/user/users/
+urlParameters: []

@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_4K4jZKuXrW
+createdAt: 2025-10-08T01:28:25.685230800
+updatedAt: 2026-03-16T23:15:10.478711
+workspaceId: wk_9mZZCUANJA
+folderId: fl_sWzaJQqqDY
+authentication:
+  token: 4b41a645afd3dd22eb9955f76dfd4ca9e9e60b03
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "username" : "jemo",
+      "password" : "jemo"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: WIDWaEVyyI
+method: POST
+name: 127.0.0.1:8000/auth/jwt/create/
+sortPriority: 0.0
+url: http://127.0.0.1:8000/auth/jwt/create/
+urlParameters: []
