@@ -2,7 +2,7 @@ type: folder
 model: folder
 id: fl_pqST3s4ej4
 createdAt: 2026-03-16T23:15:25.412104
-updatedAt: 2026-03-16T23:15:40.647999800
+updatedAt: 2026-03-18T02:44:26.929953400
 workspaceId: wk_9mZZCUANJA
 folderId: null
 authentication: {}
@@ -10,4 +10,4 @@ authenticationType: null
 description: ''
 headers: []
 name: portfolio/blog-review
-sortPriority: 2666.6666666666665
+sortPriority: 3000.0

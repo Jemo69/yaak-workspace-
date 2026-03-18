@@ -1,0 +1,16 @@
+type: websocket_request
+model: websocket_request
+id: wr_fqCUbikxqB
+createdAt: 2026-03-18T02:44:23.312366800
+updatedAt: 2026-03-18T02:47:14.034137400
+workspaceId: wk_9mZZCUANJA
+folderId: fl_7zSta8Fuxj
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+message: ''
+name: WebSocket Request
+sortPriority: 0.0
+url: wss://localhost:8001/chat
+urlParameters: []
